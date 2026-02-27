@@ -1,0 +1,7 @@
+# Lưu ý: Dùng dấu gạch chéo xuôi (/)
+path: D:/xu_li_anh_bien_so/test/AI_BienSoXe/datasets
+train: train/images
+val: val/images
+
+nc: 1
+names: ['license_plate']
